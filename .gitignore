@@ -1,0 +1,52 @@
+# Build artifacts
+*.exe
+*.obj
+*.o
+*.lib
+*.dll
+*.pdb
+*.ilk
+*.exp
+*.log
+
+# VS Code settings
+.vscode/
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# CMake build folders
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# vcpkg internals (keep manifest files)
+vcpkg/buildtrees/
+vcpkg/packages/
+vcpkg/downloads/
+vcpkg_installed/
+vcpkg/_*
+vcpkg/*.bat
+vcpkg/*.sh
+vcpkg/*.exe
+vcpkg/*.cmake
+vcpkg/scripts/
+
+# Keep these for manifest mode
+!vcpkg.json
+!vcpkg.lock.json
+
+# OS-specific
+Thumbs.db
+.DS_Store
+
+# Backup and temp files
+*.tmp
+*.bak
+*.swp
+*.swo
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.user
