@@ -1,10 +1,11 @@
 {
   "name": "stefan-engine",
   "version": "0.1.0",
+  "builtin-baseline": "b61e5146d2e883945beda481ca4ab42fd3c287f5",
   "dependencies": [
     {
       "name": "sdl2",
-      "version>=": "2.28.0"
+      "version>=": "2.28.5"
     }
   ]
 }
